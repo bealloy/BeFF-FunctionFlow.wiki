@@ -67,7 +67,7 @@ We welcome contributions from the community! Here's how you can help:
 - Function analysis is a methodology used to break down systems into their core functions, helping in decision-making and optimization.
 
 **2. Can I contribute to BeFF?**
-- Yes! BeFF is an open-source project, and we welcome contributions. Please refer to the [Contribution Guide](https://github.com/your-repo/BeFF/wiki/Contribution-Guide) for more details.
+- Yes! BeFF is an open-source project, and we welcome contributions.
 
 **3. How do I report an issue?**
 - You can report issues on the [GitHub Issues](https://github.com/bealloy/BeFF---FunctionFlow-/issues) page. Please provide detailed steps to reproduce any bugs to help us address them more efficiently.
