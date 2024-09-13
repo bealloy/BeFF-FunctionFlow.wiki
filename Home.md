@@ -9,7 +9,7 @@ BeFF is an open-source tool designed to help users define, analyze, and optimize
 
 Clone the BeFF repository:
 
-`git clone https://github.com/your-repo/BeFF.git`
+`git clone https://github.com/bealloy/BeFF---FunctionFlow-.git`
 
 Navigate to the project directory:
 
@@ -47,7 +47,32 @@ We welcome contributions from the community! Here's how you can help:
    git checkout -b feature-branch
 3. **Submit a Pull Request (PR)**: Start by forking the project on GitHub.
 4. **Submit a Pull Request (PR)**: Once your changes are complete, submit a PR to the main repository.
-5. **Check the Issues**: Visit the [Issues](https://github.com/your-repo/BeFF/issues) tab to see tasks marked as “good first issue” for beginners.
+5. **Check the Issues**: Visit the [Issues](https://github.com/bealloy/BeFF---FunctionFlow-/issues) tab to see tasks marked as “good first issue” for beginners.
+
+### **Roadmap**
+
+**Phase 1 (MVP)**:
+- Basic function creation and visualization.
+- Report generation.
+- Simple deployment (Docker and Render).
+
+**Phase 2**:
+- Advanced analysis tools.
+- Team collaboration features.
+- Real-time updates and cloud storage integration.
+
+### **FAQs**
+
+**1. What is function analysis?**
+- Function analysis is a methodology used to break down systems into their core functions, helping in decision-making and optimization.
+
+**2. Can I contribute to BeFF?**
+- Yes! BeFF is an open-source project, and we welcome contributions. Please refer to the [Contribution Guide](https://github.com/your-repo/BeFF/wiki/Contribution-Guide) for more details.
+
+**3. How do I report an issue?**
+- You can report issues on the [GitHub Issues](https://github.com/bealloy/BeFF---FunctionFlow-/issues) page. Please provide detailed steps to reproduce any bugs to help us address them more efficiently.
+
+
 
 
 
